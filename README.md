@@ -57,6 +57,7 @@ A hand-picked collection of awesome lists.
 - [awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents) — Agent frameworks and real projects. — _Rare focused index of the agent ecosystem._
 - [awesome-datascience](https://github.com/academic/awesome-datascience) — Data science curriculum, tools, and datasets. — _A broad map of the field beyond just libraries._
 - [awesome-computer-vision](https://github.com/jbhuang0604/awesome-computer-vision) — Computer vision papers and code. — _Solid CV resource that pairs papers with implementations._
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) — Bilingual reference guide to robotics software, hardware, models, datasets, and benchmarks. — _Helps readers find original sources across the hardware and learning sides of robotics._
 - [awesome-mlops](https://github.com/visenger/awesome-mlops) — MLOps tools and practices. — _The operational side of ML, which most lists ignore._
 - [best-of-ml-python](https://github.com/ml-tooling/best-of-ml-python) — Ranked, continuously updated ML libraries for Python. — _Ranks and filters, which cuts through library noise._
 
